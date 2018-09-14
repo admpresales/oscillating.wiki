@@ -94,4 +94,4 @@ Commit and push the code.
 
 * Run the pipeline from Octane or the "Corndog" from Jenkins
 
-## Continue on to [Exercise 3](/AMSPreSales-Demos/Trainings/wiki/DevOps-Filling-In-Octane-Analysis-(Ex-3))  &#x1f449;
+## Continue on to [Exercise 3](/admpresales/oscillating/wiki/DevOps-Filling-In-Octane-Analysis-(Ex-3))  &#x1f449;

@@ -4,8 +4,6 @@ These exercises are meant to bring your attention to how areas of the Octane Pip
 
 By the end of the exercises, you may not feel like an expert but you should be able to walk away with some confidence on the steps you can do to populate the Octane Pipeline Analysis screen for a custom demo.
 
-It is expected that you have completed the pre-work prior to the start.  If you have not, it will be wisest if you cover [DevOps Pre-Work](DevOps-Pre-Work#background) now.
-
 For these exercises, you will need the following containers:
 * AutoPass
 * DevOps
@@ -118,4 +116,4 @@ public void myNewTest() {
 
 ![1.7.20.octane-quality-module.png](/admpresales/oscillating/wiki/images/2018-03-bootcamp/fillingin-octane-analysis/ex1/imgs/1.7.20.octane-quality-module.png)
 
-## Continue on to [Exercise 2](/AMSPreSales-Demos/Trainings/wiki/DevOps-Filling-In-Octane-Analysis-(Ex-2))  &#x1f449;
+## Continue on to [Exercise 2](/admpresales/oscillating/wiki/DevOps-Filling-In-Octane-Analysis-(Ex-2))  &#x1f449;

@@ -63,4 +63,4 @@ Commit these changes and now Push the changes to the GitRepo in the devops conta
 
 ![3.2.70.octane-failure-analysis-whosonit.png](/admpresales/oscillating/wiki/images/2018-03-bootcamp/fillingin-octane-analysis/ex3/imgs/3.2.70.octane-failure-analysis-whosonit.png)
 
-## [Continue](/AMSPreSales-Demos/Trainings/wiki/DevOps-Filling-In-Octane-Analysis-completion) &#x1f449;
+## [Continue](/admpresales/oscillating/wiki/DevOps-Filling-In-Octane-Analysis-completion) &#x1f449;
