@@ -16,14 +16,14 @@ For these exercises, you will need the following containers:
 &#x1F340; `If you can connect to www.github.com from your devops container, then from a terminal window on NimbusServer with the devops container up, run the following command:`
 
 ```
-docker exec devops bash -c "su -s /bin/bash -c 'git clone --mirror https://github.com/admpresales/aos-web-lft4se.git /gitrepo/aos-web-lft4se' apache"
+docker exec devops bash -c "su -s /bin/bash -c 'git clone --mirror https://github.com/admpresales/oscillating.git /gitrepo/oscillating' apache"
 ```
 
 `If your container can not connect to the internet, then use these from your terminal window`
 ```
-git clone --mirror https://github.com/admpresales/aos-web-lft4se.git aos-web-lft4se
-docker cp aos-web-lft4se devops:/gitrepo
-docker exec devops bash -c 'chown -R apache:apache /gitrepo/aos-web-lft4se'
+git clone --mirror https://github.com/admpresales/oscillating.git oscillating
+docker cp oscillating devops:/gitrepo
+docker exec devops bash -c 'chown -R apache:apache /gitrepo/oscillating'
 ```
 **You would of course replace the url and name to the git project you wish to use in the above steps**
 
