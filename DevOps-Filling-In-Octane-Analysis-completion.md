@@ -1,6 +1,6 @@
 # Congratulations
 
-![](/AMSPreSales-Demos/Trainings/blob/master/images/2018-03-bootcamp/fillingin-octane-analysis/animated-congratulation-image-0092.gif)
+![](/admpresales/oscillating/wiki/images/2018-03-bootcamp/fillingin-octane-analysis/animated-congratulation-image-0092.gif)
 
 You have completed the course on how to populate the Octane Pipeline Analysis screen.
 The exercises were meant to bring your attention to how areas of the Octane Pipeline Analysis screen relates to activities people would be doing through out the process of creating and executing tests along with code changes.
